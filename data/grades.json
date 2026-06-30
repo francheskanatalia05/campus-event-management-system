@@ -1,0 +1,80 @@
+{
+  "module": "grading_assessment",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "total_grades": 8760,
+  "grades": [
+    {
+      "grade_id": "GRD-001",
+      "student_id": "2026-001",
+      "course": "BSCS 301",
+      "subject": "Data Structures",
+      "prelim": 85,
+      "midterm": 88,
+      "final": 90,
+      "average": 87.67,
+      "grade": "1.50",
+      "status": "Passed",
+      "semester": "2nd Sem 2025-2026"
+    },
+    {
+      "grade_id": "GRD-002",
+      "student_id": "2026-002",
+      "course": "BSIT 201",
+      "subject": "Web Development",
+      "prelim": 78,
+      "midterm": 82,
+      "final": 85,
+      "average": 81.67,
+      "grade": "2.00",
+      "status": "Passed",
+      "semester": "2nd Sem 2025-2026"
+    },
+    {
+      "grade_id": "GRD-003",
+      "student_id": "2026-003",
+      "course": "BSCE 401",
+      "subject": "Structural Analysis",
+      "prelim": 72,
+      "midterm": 75,
+      "final": 78,
+      "average": 75.00,
+      "grade": "2.50",
+      "status": "Passed",
+      "semester": "2nd Sem 2025-2026"
+    },
+    {
+      "grade_id": "GRD-004",
+      "student_id": "2026-004",
+      "course": "BSME 101",
+      "subject": "Engineering Mechanics",
+      "prelim": 65,
+      "midterm": 68,
+      "final": 70,
+      "average": 67.67,
+      "grade": "3.00",
+      "status": "Passed",
+      "semester": "2nd Sem 2025-2026"
+    },
+    {
+      "grade_id": "GRD-005",
+      "student_id": "2026-005",
+      "course": "BSEE 201",
+      "subject": "Circuit Analysis",
+      "prelim": 82,
+      "midterm": 85,
+      "final": 88,
+      "average": 85.00,
+      "grade": "1.75",
+      "status": "Passed",
+      "semester": "2nd Sem 2025-2026"
+    }
+  ],
+  "summary": {
+    "total_students": 1247,
+    "passing_rate": "92.3%",
+    "average_grade": "2.15",
+    "honor_students": 189,
+    "deans_lister": 124,
+    "presidents_lister": 65
+  }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Dashboard - SC-IIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🏛️</span>
+                <span class="brand-text">SC-IIS Dashboard</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Event System</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link active">System Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1>Smart Campus Integrated Information System</h1>
+            <p class="subtitle">Central Dashboard - Real-time data from all campus modules</p>
+        </div>
+
+        <!-- Integration Status Bar -->
+        <div class="integration-status-bar">
+            <div class="status-item">
+                <span class="status-dot online"></span>
+                Event Management System
+                <span class="status-label">(Active)</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot online"></span>
+                Student Management System
+                <span class="status-label">(Mock Data Loaded)</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot online"></span>
+                Room Scheduling System
+                <span class="status-label">(Mock Data Loaded)</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot pending"></span>
+                Attendance System
+                <span class="status-label">(Mock Data Ready)</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot pending"></span>
+                Grading System
+                <span class="status-label">(Mock Data Ready)</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot pending"></span>
+                Library System
+                <span class="status-label">(Pending)</span>
+            </div>
+        </div>
+
+        <!-- System Overview Stats -->
+        <div class="stats-grid system-stats">
+            <div class="stat-card">
+                <div class="stat-label">Total Students</div>
+                <div class="stat-value" id="sysTotalStudents">0</div>
+                <div class="stat-change" id="sysStudentChange">Loading...</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Total Events</div>
+                <div class="stat-value" id="sysTotalEvents">0</div>
+                <div class="stat-change" id="sysEventChange">Loading...</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Event Registrations</div>
+                <div class="stat-value" id="sysTotalRegistrations">0</div>
+                <div class="stat-change" id="sysRegChange">Loading...</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Available Rooms</div>
+                <div class="stat-value" id="sysAvailableRooms">0</div>
+                <div class="stat-change" id="sysRoomChange">Loading...</div>
+            </div>
+        </div>
+
+        <!-- Module Cards with Real Data -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>Campus Modules Overview</h2>
+                <p>Real-time data from integrated subsystems</p>
+            </div>
+            <div class="module-grid-placeholder" id="moduleGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Integration Log -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>Integration Activity Log</h2>
+                <p>Real-time data exchange between modules</p>
+            </div>
+            <div class="integration-log" id="integrationLog">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            <div id="sysLastUpdate" class="log-footer">
+                Last updated: Just now
+            </div>
+        </div>
+
+        <!-- API Endpoints -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>API Endpoints (Event Management)</h2>
+                <p>Simulated API endpoints for integration testing</p>
+            </div>
+            <div class="api-status-grid">
+                <div class="api-item">
+                    <span class="api-method get">GET</span>
+                    <span class="api-endpoint">/api/events</span>
+                    <span class="api-status online">200 OK</span>
+                </div>
+                <div class="api-item">
+                    <span class="api-method post">POST</span>
+                    <span class="api-endpoint">/api/events</span>
+                    <span class="api-status online">201 Created</span>
+                </div>
+                <div class="api-item">
+                    <span class="api-method get">GET</span>
+                    <span class="api-endpoint">/api/events/:id</span>
+                    <span class="api-status online">200 OK</span>
+                </div>
+                <div class="api-item">
+                    <span class="api-method post">POST</span>
+                    <span class="api-endpoint">/api/register</span>
+                    <span class="api-status online">201 Created</span>
+                </div>
+                <div class="api-item">
+                    <span class="api-method get">GET</span>
+                    <span class="api-endpoint">/api/students (Mock)</span>
+                    <span class="api-status online">200 OK</span>
+                </div>
+                <div class="api-item">
+                    <span class="api-method get">GET</span>
+                    <span class="api-endpoint">/api/rooms (Mock)</span>
+                    <span class="api-status online">200 OK</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

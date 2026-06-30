@@ -1,0 +1,15 @@
+{
+  "event_id": "EVT-001",
+  "event_name": "Campus Music Fest 2026",
+  "description": "A night of live performances featuring the university's top bands, solo artists, and a special guest performer. Enjoy an evening of music, lights, and campus community spirit.",
+  "event_date": "2026-07-25",
+  "start_time": "20:30",
+  "venue": "Gymnasium",
+  "capacity": 200,
+  "category": "Social",
+  "registered_students": [],
+  "attendance_count": 0,
+  "event_status": "upcoming",
+  "created_at": "2026-06-25T10:30:00Z",
+  "photo": "YOUR_PEXELS_PHOTO_URL_HERE"
+}

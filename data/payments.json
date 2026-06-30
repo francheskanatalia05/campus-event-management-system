@@ -1,0 +1,41 @@
+{
+  "module": "payment_billing",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "payment_data": {
+    "total_revenue": 5423450.50,
+    "total_transactions": 3456,
+    "pending_payments": 567890.25,
+    "recent_payments": [
+      {
+        "payment_id": "PAY-001",
+        "student_id": "2026-001",
+        "amount": 8750.00,
+        "payment_date": "2026-06-25",
+        "payment_method": "Bank Transfer",
+        "status": "Completed"
+      },
+      {
+        "payment_id": "PAY-002",
+        "student_id": "2026-002",
+        "amount": 8500.00,
+        "payment_date": "2026-06-24",
+        "payment_method": "Cash",
+        "status": "Completed"
+      },
+      {
+        "payment_id": "PAY-003",
+        "student_id": "2026-003",
+        "amount": 8750.00,
+        "payment_date": "2026-06-23",
+        "payment_method": "Online Banking",
+        "status": "Pending"
+      }
+    ],
+    "summary": {
+      "tuition_revenue": 5000000.00,
+      "misc_fees": 423450.50,
+      "collections_today": 145000.00,
+      "collection_rate": "78.5%"
+    }
+  }
+}

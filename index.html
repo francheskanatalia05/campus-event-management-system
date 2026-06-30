@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">📋</span>
+                <span class="brand-text">Event Management</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Dashboard</a></li>
+                <li class="nav-item"><a href="create-event.html" class="nav-link">Create Event</a></li>
+                <li class="nav-item"><a href="upcoming-events.html" class="nav-link">Upcoming</a></li>
+                <li class="nav-item"><a href="all-events.html" class="nav-link">All Events</a></li>
+                <li class="nav-item"><a href="registrations.html" class="nav-link">Registrations</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">System Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1>Event Management Dashboard</h1>
+            <p class="subtitle">Overview of all campus events and activities</p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="stats-grid" id="statsGrid">
+            <div class="stat-card">
+                <div class="stat-label">Total Events</div>
+                <div class="stat-value" id="statTotalEvents">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Upcoming Events</div>
+                <div class="stat-value" id="statUpcomingEvents">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Total Registrations</div>
+                <div class="stat-value" id="statTotalRegistrations">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Event Categories</div>
+                <div class="stat-value" id="statCategories">0</div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <div class="quick-action-card">
+                <h3>Create New Event</h3>
+                <p>Add a new event to the system</p>
+                <a href="create-event.html" class="btn btn-primary">Create Event</a>
+            </div>
+            <div class="quick-action-card">
+                <h3>Register Student</h3>
+                <p>Register a student for an event</p>
+                <a href="registrations.html" class="btn btn-success">Register Now</a>
+            </div>
+            <div class="quick-action-card">
+                <h3>View All Events</h3>
+                <p>See complete list of all events</p>
+                <a href="all-events.html" class="btn btn-secondary">View Events</a>
+            </div>
+            <div class="quick-action-card">
+                <h3>System Dashboard</h3>
+                <p>View integrated system data</p>
+                <a href="dashboard.html" class="btn btn-secondary">Open Dashboard</a>
+            </div>
+        </div>
+
+        <!-- Recent Events -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>Recent Events</h2>
+                <p>Most recently created events</p>
+            </div>
+            <div id="recentEventsList" class="events-grid">
+                <p class="empty-state">No events have been created yet</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "module": "analytics_reporting",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "report_period": "June 2026",
+  "analytics_data": {
+    "campus_summary": {
+      "total_students": 1247,
+      "total_faculty": 145,
+      "total_staff": 87,
+      "total_departments": 12,
+      "total_programs": 28,
+      "campus_area": "45 hectares"
+    },
+    "academic_metrics": {
+      "average_student_gpa": 2.15,
+      "passing_rate": "92.3%",
+      "retention_rate": "89.7%",
+      "graduation_rate": "78.5%"
+    },
+    "resource_utilization": {
+      "library_usage_rate": "68%",
+      "room_utilization_rate": "72%",
+      "lab_utilization_rate": "55%",
+      "event_participation_rate": "34%"
+    },
+    "trends": {
+      "enrollment_trend": "+5.2% from last year",
+      "library_usage_trend": "-2.1% from last month",
+      "event_participation_trend": "+15.3% from last month"
+    }
+  }
+}

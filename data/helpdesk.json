@@ -1,0 +1,164 @@
+{
+  "module": "helpdesk_ticketing",
+  "last_updated": "2026-06-29T14:30:00Z",
+  "total_tickets": 89,
+  "tickets": [
+    {
+      "ticket_id": "TKT-001",
+      "title": "Wi-Fi Connection Issue in Engineering Building",
+      "description": "Students cannot connect to the campus Wi-Fi network in room 301",
+      "category": "Network",
+      "priority": "High",
+      "status": "Resolved",
+      "submitted_by": "student_2026-001",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-25",
+      "resolved_date": "2026-06-26",
+      "resolution": "Router restarted and network settings updated"
+    },
+    {
+      "ticket_id": "TKT-002",
+      "title": "Portal Login Problem",
+      "description": "Unable to access the student portal using correct credentials",
+      "category": "System Access",
+      "priority": "Medium",
+      "status": "In Progress",
+      "submitted_by": "student_2026-002",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-27",
+      "resolved_date": null,
+      "resolution": "Under investigation"
+    },
+    {
+      "ticket_id": "TKT-003",
+      "title": "Printer Not Working - Library",
+      "description": "The printer on the 2nd floor of the library is not responding",
+      "category": "Hardware",
+      "priority": "Low",
+      "status": "Open",
+      "submitted_by": "staff_004",
+      "assigned_to": "Maintenance Team",
+      "submitted_date": "2026-06-28",
+      "resolved_date": null,
+      "resolution": "Pending assignment"
+    },
+    {
+      "ticket_id": "TKT-004",
+      "title": "System Access Request for New Faculty",
+      "description": "New faculty member requires access to grade encoding system",
+      "category": "Access Request",
+      "priority": "High",
+      "status": "Resolved",
+      "submitted_by": "admin_002",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-24",
+      "resolved_date": "2026-06-25",
+      "resolution": "Account created and access granted"
+    },
+    {
+      "ticket_id": "TKT-005",
+      "title": "Account Recovery - Student Portal",
+      "description": "Student forgot password and cannot recover using email",
+      "category": "Account Management",
+      "priority": "Medium",
+      "status": "In Progress",
+      "submitted_by": "student_2026-005",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-26",
+      "resolved_date": null,
+      "resolution": "Password reset link sent"
+    },
+    {
+      "ticket_id": "TKT-006",
+      "title": "Projector Not Displaying Correctly",
+      "description": "Projector in Auditorium A has color distortion",
+      "category": "Hardware",
+      "priority": "Medium",
+      "status": "Resolved",
+      "submitted_by": "faculty_003",
+      "assigned_to": "Maintenance Team",
+      "submitted_date": "2026-06-23",
+      "resolved_date": "2026-06-24",
+      "resolution": "Replaced projector bulb and adjusted settings"
+    },
+    {
+      "ticket_id": "TKT-007",
+      "title": "Software Installation Request",
+      "description": "Request to install Python and relevant packages on lab computers",
+      "category": "Software Request",
+      "priority": "Low",
+      "status": "Open",
+      "submitted_by": "faculty_006",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-29",
+      "resolved_date": null,
+      "resolution": "Awaiting approval"
+    },
+    {
+      "ticket_id": "TKT-008",
+      "title": "Email Service Interruption",
+      "description": "Faculty reporting email service interruptions throughout the day",
+      "category": "Email System",
+      "priority": "High",
+      "status": "Resolved",
+      "submitted_by": "admin_001",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-22",
+      "resolved_date": "2026-06-22",
+      "resolution": "Restarted email server and cleared queued messages"
+    },
+    {
+      "ticket_id": "TKT-009",
+      "title": "Classroom Scheduling Conflict",
+      "description": "Two classes scheduled in the same room at the same time",
+      "category": "Scheduling",
+      "priority": "Medium",
+      "status": "In Progress",
+      "submitted_by": "faculty_002",
+      "assigned_to": "Registrar's Office",
+      "submitted_date": "2026-06-28",
+      "resolved_date": null,
+      "resolution": "Investigating scheduling conflict"
+    },
+    {
+      "ticket_id": "TKT-010",
+      "title": "Blackboard LMS Access Issue",
+      "description": "Students unable to access Blackboard Learning Management System",
+      "category": "System Access",
+      "priority": "High",
+      "status": "Resolved",
+      "submitted_by": "student_2026-003",
+      "assigned_to": "IT Support Team",
+      "submitted_date": "2026-06-21",
+      "resolved_date": "2026-06-21",
+      "resolution": "Updated system permissions and cleared cache"
+    }
+  ],
+  "summary": {
+    "total_tickets": 89,
+    "by_status": {
+      "Resolved": 56,
+      "In Progress": 18,
+      "Open": 15
+    },
+    "by_priority": {
+      "High": 28,
+      "Medium": 35,
+      "Low": 26
+    },
+    "by_category": {
+      "Network": 12,
+      "System Access": 15,
+      "Hardware": 10,
+      "Access Request": 8,
+      "Account Management": 9,
+      "Software Request": 11,
+      "Email System": 7,
+      "Scheduling": 9,
+      "Other": 8
+    },
+    "resolution_rate": "62.9%",
+    "average_resolution_time": "2.3 days",
+    "open_tickets_high_priority": 5
+  }
+}

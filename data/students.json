@@ -1,0 +1,113 @@
+{
+  "module": "student_management",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "total_students": 1247,
+  "students": [
+    {
+      "student_id": "2026-001",
+      "name": "Juan Dela Cruz",
+      "course": "BSCS",
+      "year": 3,
+      "email": "juan.delacruz@university.edu.ph",
+      "contact": "09123456789",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-002",
+      "name": "Maria Santos",
+      "course": "BSIT",
+      "year": 2,
+      "email": "maria.santos@university.edu.ph",
+      "contact": "09123456790",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-003",
+      "name": "Jose Rizal",
+      "course": "BSCE",
+      "year": 4,
+      "email": "jose.rizal@university.edu.ph",
+      "contact": "09123456791",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-004",
+      "name": "Andres Bonifacio",
+      "course": "BSME",
+      "year": 1,
+      "email": "andres.bonifacio@university.edu.ph",
+      "contact": "09123456792",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-005",
+      "name": "Gabriela Silang",
+      "course": "BSEE",
+      "year": 2,
+      "email": "gabriela.silang@university.edu.ph",
+      "contact": "09123456793",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-006",
+      "name": "Josefa Llanes",
+      "course": "BSCS",
+      "year": 3,
+      "email": "josefa.llanes@university.edu.ph",
+      "contact": "09123456794",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-007",
+      "name": "Gregorio Del Pilar",
+      "course": "BSIT",
+      "year": 4,
+      "email": "gregorio.delpilar@university.edu.ph",
+      "contact": "09123456795",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-008",
+      "name": "Marcelo Del Pilar",
+      "course": "BSCE",
+      "year": 2,
+      "email": "marcelo.delpilar@university.edu.ph",
+      "contact": "09123456796",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-009",
+      "name": "Graciano Lopez",
+      "course": "BSME",
+      "year": 3,
+      "email": "graciano.lopez@university.edu.ph",
+      "contact": "09123456797",
+      "status": "Enrolled"
+    },
+    {
+      "student_id": "2026-010",
+      "name": "Jose Abad Santos",
+      "course": "BSEE",
+      "year": 4,
+      "email": "jose.abadsantos@university.edu.ph",
+      "contact": "09123456798",
+      "status": "Enrolled"
+    }
+  ],
+  "summary": {
+    "total_enrolled": 1247,
+    "by_course": {
+      "BSCS": 312,
+      "BSIT": 289,
+      "BSCE": 215,
+      "BSME": 198,
+      "BSEE": 233
+    },
+    "by_year": {
+      "1": 312,
+      "2": 298,
+      "3": 324,
+      "4": 313
+    }
+  }
+}

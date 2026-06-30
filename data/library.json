@@ -1,0 +1,47 @@
+{
+  "module": "library_management",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "total_books": 3456,
+  "library_data": {
+    "books": [
+      {
+        "book_id": "BK-001",
+        "title": "Data Structures and Algorithms",
+        "author": "Robert Lafore",
+        "isbn": "978-0132576277",
+        "category": "Computer Science",
+        "total_copies": 15,
+        "available": 8,
+        "borrowed": 7
+      },
+      {
+        "book_id": "BK-002",
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "isbn": "978-0262033848",
+        "category": "Computer Science",
+        "total_copies": 20,
+        "available": 12,
+        "borrowed": 8
+      },
+      {
+        "book_id": "BK-003",
+        "title": "The Philippine Constitution",
+        "author": "Joaquin G. Bernas",
+        "isbn": "978-9712345678",
+        "category": "Social Science",
+        "total_copies": 10,
+        "available": 3,
+        "borrowed": 7
+      }
+    ],
+    "summary": {
+      "total_books": 3456,
+      "unique_titles": 1234,
+      "total_borrowed": 567,
+      "overdue_items": 45,
+      "most_borrowed": "Data Structures and Algorithms",
+      "library_usage_today": 189
+    }
+  }
+}

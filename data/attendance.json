@@ -1,0 +1,63 @@
+{
+  "module": "attendance_monitoring",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "total_records": 5432,
+  "attendance": [
+    {
+      "attendance_id": "ATT-001",
+      "student_id": "2026-001",
+      "date": "2026-06-25",
+      "time": "08:00",
+      "status": "present",
+      "module": "BSCS 301",
+      "instructor": "Dr. Santos"
+    },
+    {
+      "attendance_id": "ATT-002",
+      "student_id": "2026-002",
+      "date": "2026-06-25",
+      "time": "08:00",
+      "status": "present",
+      "module": "BSIT 201",
+      "instructor": "Prof. Reyes"
+    },
+    {
+      "attendance_id": "ATT-003",
+      "student_id": "2026-003",
+      "date": "2026-06-25",
+      "time": "08:00",
+      "status": "absent",
+      "module": "BSCE 401",
+      "instructor": "Dr. Cruz"
+    },
+    {
+      "attendance_id": "ATT-004",
+      "student_id": "2026-004",
+      "date": "2026-06-25",
+      "time": "08:00",
+      "status": "present",
+      "module": "BSME 101",
+      "instructor": "Prof. Garcia"
+    },
+    {
+      "attendance_id": "ATT-005",
+      "student_id": "2026-005",
+      "date": "2026-06-25",
+      "time": "08:00",
+      "status": "present",
+      "module": "BSEE 201",
+      "instructor": "Dr. Martinez"
+    }
+  ],
+  "summary": {
+    "total_present": 4321,
+    "total_absent": 1111,
+    "attendance_rate": "79.5%",
+    "today": {
+      "date": "2026-06-26",
+      "present": 189,
+      "absent": 45,
+      "total": 234
+    }
+  }
+}

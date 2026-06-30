@@ -1,0 +1,22 @@
+{
+  "module": "enrollment_registration",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "semester": "2nd Semester 2025-2026",
+  "enrollment_data": {
+    "total_enrolled": 1247,
+    "new_students": 234,
+    "returning_students": 1013,
+    "by_department": {
+      "College of Computer Studies": 312,
+      "College of Engineering": 289,
+      "College of Business": 215,
+      "College of Education": 198,
+      "College of Arts and Sciences": 233
+    },
+    "enrollment_status": {
+      "fully_paid": 987,
+      "partial_paid": 156,
+      "pending": 104
+    }
+  }
+}

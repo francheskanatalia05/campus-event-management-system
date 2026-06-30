@@ -1,0 +1,131 @@
+{
+  "module": "learning_materials",
+  "last_updated": "2026-06-29T14:30:00Z",
+  "total_materials": 234,
+  "materials": [
+    {
+      "material_id": "MAT-001",
+      "title": "Data Structures Lecture Notes",
+      "course": "BSCS 301",
+      "type": "PDF",
+      "file_size": "2.4 MB",
+      "uploaded_by": "Dr. Maria Santos",
+      "upload_date": "2026-06-20",
+      "downloads": 156,
+      "description": "Comprehensive notes on arrays, linked lists, stacks, and queues"
+    },
+    {
+      "material_id": "MAT-002",
+      "title": "Web Development Tutorial - HTML & CSS",
+      "course": "BSIT 201",
+      "type": "Video",
+      "file_size": "450 MB",
+      "uploaded_by": "Prof. Elena Torres",
+      "upload_date": "2026-06-18",
+      "downloads": 234,
+      "description": "Step-by-step tutorial for building responsive websites"
+    },
+    {
+      "material_id": "MAT-003",
+      "title": "Structural Analysis Guide",
+      "course": "BSCE 401",
+      "type": "PDF",
+      "file_size": "5.6 MB",
+      "uploaded_by": "Dr. Ricardo Gomez",
+      "upload_date": "2026-06-15",
+      "downloads": 89,
+      "description": "Principles of structural analysis with sample problems"
+    },
+    {
+      "material_id": "MAT-004",
+      "title": "Engineering Mechanics Problems",
+      "course": "BSME 101",
+      "type": "Document",
+      "file_size": "1.2 MB",
+      "uploaded_by": "Prof. Juan Reyes",
+      "upload_date": "2026-06-12",
+      "downloads": 67,
+      "description": "Practice problems for engineering mechanics"
+    },
+    {
+      "material_id": "MAT-005",
+      "title": "Circuit Analysis Lab Manual",
+      "course": "BSEE 201",
+      "type": "PDF",
+      "file_size": "3.8 MB",
+      "uploaded_by": "Prof. Jose Garcia",
+      "upload_date": "2026-06-10",
+      "downloads": 112,
+      "description": "Lab exercises for circuit analysis"
+    },
+    {
+      "material_id": "MAT-006",
+      "title": "Business Management Principles",
+      "course": "BUS 301",
+      "type": "Presentation",
+      "file_size": "8.2 MB",
+      "uploaded_by": "Dr. Ana Cruz",
+      "upload_date": "2026-06-08",
+      "downloads": 78,
+      "description": "Management theories and practices"
+    },
+    {
+      "material_id": "MAT-007",
+      "title": "Advanced Database Systems",
+      "course": "BSCS 402",
+      "type": "PDF",
+      "file_size": "4.1 MB",
+      "uploaded_by": "Prof. Elena Torres",
+      "upload_date": "2026-06-05",
+      "downloads": 145,
+      "description": "Advanced topics in database management and design"
+    },
+    {
+      "material_id": "MAT-008",
+      "title": "Python Programming for Beginners",
+      "course": "BSIT 102",
+      "type": "Video",
+      "file_size": "620 MB",
+      "uploaded_by": "Prof. Luis Martinez",
+      "upload_date": "2026-06-01",
+      "downloads": 312,
+      "description": "Introduction to Python programming with hands-on exercises"
+    },
+    {
+      "material_id": "MAT-009",
+      "title": "Educational Psychology Lecture",
+      "course": "ED 201",
+      "type": "PDF",
+      "file_size": "1.8 MB",
+      "uploaded_by": "Dr. Antonio Fernandez",
+      "upload_date": "2026-05-28",
+      "downloads": 56,
+      "description": "Educational psychology concepts and learning theories"
+    },
+    {
+      "material_id": "MAT-010",
+      "title": "Marketing Strategies 2026",
+      "course": "BUS 202",
+      "type": "Presentation",
+      "file_size": "6.5 MB",
+      "uploaded_by": "Prof. Sofia Reyes",
+      "upload_date": "2026-05-25",
+      "downloads": 98,
+      "description": "Modern marketing strategies and digital trends"
+    }
+  ],
+  "summary": {
+    "total_materials": 234,
+    "by_type": {
+      "PDF": 98,
+      "Video": 67,
+      "Document": 45,
+      "Presentation": 24
+    },
+    "most_viewed": "Python Programming for Beginners",
+    "most_downloaded": "Web Development Tutorial - HTML & CSS",
+    "total_downloads": 1347,
+    "recent_uploads": 12,
+    "storage_used": "28.4 GB"
+  }
+}

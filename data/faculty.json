@@ -1,0 +1,116 @@
+{
+  "module": "faculty_management",
+  "last_updated": "2026-06-29T14:30:00Z",
+  "total_faculty": 145,
+  "faculty": [
+    {
+      "faculty_id": "FAC-001",
+      "name": "Dr. Maria Santos",
+      "department": "Computer Science",
+      "position": "Professor",
+      "specialization": "Data Structures and Algorithms",
+      "email": "maria.santos@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-002",
+      "name": "Prof. Juan Reyes",
+      "department": "Engineering",
+      "position": "Associate Professor",
+      "specialization": "Structural Engineering",
+      "email": "juan.reyes@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-003",
+      "name": "Dr. Ana Cruz",
+      "department": "Business",
+      "position": "Dean",
+      "specialization": "Business Administration",
+      "email": "ana.cruz@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-004",
+      "name": "Prof. Jose Garcia",
+      "department": "Arts and Sciences",
+      "position": "Professor",
+      "specialization": "Literature and Humanities",
+      "email": "jose.garcia@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-005",
+      "name": "Dr. Luis Martinez",
+      "department": "Education",
+      "position": "Associate Professor",
+      "specialization": "Educational Technology",
+      "email": "luis.martinez@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-006",
+      "name": "Prof. Elena Torres",
+      "department": "Computer Science",
+      "position": "Assistant Professor",
+      "specialization": "Web Development",
+      "email": "elena.torres@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-007",
+      "name": "Dr. Ricardo Gomez",
+      "department": "Engineering",
+      "position": "Professor",
+      "specialization": "Mechanical Engineering",
+      "email": "ricardo.gomez@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-008",
+      "name": "Prof. Sofia Reyes",
+      "department": "Business",
+      "position": "Associate Professor",
+      "specialization": "Marketing",
+      "email": "sofia.reyes@university.edu.ph",
+      "status": "Part-time"
+    },
+    {
+      "faculty_id": "FAC-009",
+      "name": "Dr. Antonio Fernandez",
+      "department": "Arts and Sciences",
+      "position": "Professor",
+      "specialization": "History",
+      "email": "antonio.fernandez@university.edu.ph",
+      "status": "Full-time"
+    },
+    {
+      "faculty_id": "FAC-010",
+      "name": "Prof. Lucia Perez",
+      "department": "Education",
+      "position": "Assistant Professor",
+      "specialization": "Curriculum Development",
+      "email": "lucia.perez@university.edu.ph",
+      "status": "Part-time"
+    }
+  ],
+  "summary": {
+    "total_faculty": 145,
+    "by_department": {
+      "Computer Science": 32,
+      "Engineering": 28,
+      "Business": 25,
+      "Education": 30,
+      "Arts and Sciences": 30
+    },
+    "full_time": 112,
+    "part_time": 33,
+    "by_position": {
+      "Professor": 45,
+      "Associate Professor": 38,
+      "Assistant Professor": 42,
+      "Dean": 5,
+      "Others": 15
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "module": "room_scheduling",
+  "last_updated": "2026-06-26T10:30:00Z",
+  "total_rooms": 45,
+  "rooms": [
+    {
+      "room_id": "RM-001",
+      "room_name": "Engineering Auditorium",
+      "capacity": 200,
+      "type": "Auditorium",
+      "floor": "Ground",
+      "building": "Engineering Building",
+      "status": "available",
+      "facilities": ["Projector", "Sound System", "Air Conditioning"],
+      "today_bookings": []
+    },
+    {
+      "room_id": "RM-002",
+      "room_name": "Hall A",
+      "capacity": 150,
+      "type": "Lecture Hall",
+      "floor": "2nd",
+      "building": "Main Building",
+      "status": "available",
+      "facilities": ["Projector", "Whiteboard"],
+      "today_bookings": [
+        {
+          "time": "08:00-10:00",
+          "event": "Tech Symposium",
+          "organizer": "College of Computer Studies"
+        }
+      ]
+    },
+    {
+      "room_id": "RM-003",
+      "room_name": "Gymnasium",
+      "capacity": 500,
+      "type": "Sports Facility",
+      "floor": "Ground",
+      "building": "Sports Complex",
+      "status": "available",
+      "facilities": ["Basketball Court", "Stage", "Sound System"],
+      "today_bookings": []
+    },
+    {
+      "room_id": "RM-004",
+      "room_name": "University Theater",
+      "capacity": 300,
+      "type": "Theater",
+      "floor": "3rd",
+      "building": "Performing Arts Building",
+      "status": "available",
+      "facilities": ["Stage", "Lighting System", "Sound System", "Seating"],
+      "today_bookings": []
+    }
+  ],
+  "summary": {
+    "total_rooms": 45,
+    "available_now": 28,
+    "occupied_now": 17,
+    "today_bookings": 12,
+    "most_used": "Hall A - 45 bookings this month"
+  }
+}

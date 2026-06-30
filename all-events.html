@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">📋</span>
+                <span class="brand-text">Event Management</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Dashboard</a></li>
+                <li class="nav-item"><a href="create-event.html" class="nav-link">Create Event</a></li>
+                <li class="nav-item"><a href="upcoming-events.html" class="nav-link">Upcoming</a></li>
+                <li class="nav-item"><a href="all-events.html" class="nav-link active">All Events</a></li>
+                <li class="nav-item"><a href="registrations.html" class="nav-link">Registrations</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">System Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="page-header">
+            <h1>All Events</h1>
+            <p class="subtitle">Complete list of all events in the system</p>
+        </div>
+
+        <div class="content-section">
+            <div id="allEventsList" class="events-grid">
+                <p class="empty-state">No events have been created yet</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
